@@ -1,0 +1,37 @@
+compound_id,smiles,mw,logp,tpsa,hbd,hba,assay,ic50_nm
+CPD-001,COc1ccc2cc(ccc2c1)C(C)C(=O)O,230.26,3.04,46.5,1,2,cell,235.5
+CPD-002,CCOC(=O)N1CCC(=C2c3ccc(Cl)cc3CCc3cccnc23)CC1,382.89,4.89,42.4,0,3, Enzyme,193.6
+CPD-003,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc12,284.75,3.15,32.7,0,2,cell,144.3
+CPD-004,NC(=O)N1c2ccccc2C=Cc2ccccc12,236.27,3.39,46.3,1,1,cell,102.9
+CPD-005,c1ccccc1,78.11,,0.0,0,0,cell,213.8
+CPD-006,OC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl,296.15,4.36,49.3,2,2,enzyme,153.7
+CPD-007,O=C1NC(=O)C(N1)(c1ccccc1)c1ccccc1,252.27,1.77,58.2,2,2,enzyme,
+CPD-008,CCO,46.07,-0.0,20.2,1,1,cell,1427.4
+CPD-009,CC(=O)CC(c1ccccc1)C1=C(O)c2ccccc2OC1=O,308.33,3.61,67.5,1,4,enzyme,454.1
+CPD-010,Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(n1)-c1cccnc1,493.62,4.59,,2,7,cell,1462.1
+CPD-011,CC(C)Cc1ccc(cc1)C(C)C(=O)O,206.28,3.07,37.3,1,1,cell,154.7
+CPD-012,COCCOc1cc2ncnc(Nc3cccc(c3)C#C)c2cc1OCCOC,393.44,,74.7,1,7,cell,2139.1
+CPD-013,Cc1ccc(cc1)-c1cc(nn1-c1ccc(cc1)S(N)(=O)=O)C(F)(F)F,381.38,3.51,78.0,1,3,CELL,1253.5
+CPD-014,Cn1cnc2c1c(=O)n(C)c(=O)n2C,194.19,-1.03,61.8,0,3,cell,4033.8
+CPD-015,OC(=O)C1=CN(C2CC2)c2cc(N3CCNCC3)c(F)cc2C1=O,331.35,1.58,74.6,2,4,,7949.1
+CPD-016,Nc1nc2n(COCCO)cnc2c(=O)[nH]1,225.21,-1.33,119.0,3,6,cell,6224.5
+CPD-017,CNCCC(Oc1ccc(cc1)C(F)(F)F)c1ccccc1,309.33,4.44,21.3,1,2,cell,74.0
+CPD-018,CC(C)NCC(O)COc1ccc(CC(N)=O)cc1,266.34,,84.6,3,4,enzyme,468.6
+CPD-019,Cn1c(=O)c2[nH]cnc2n(C)c1=O,180.17,-1.04,72.7,1,3,cell,3617.6
+CPD-020,Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1,253.28,1.37,98.2,2,5,cell,>10000
+CPD-021,CC(C)NCC(O)COc1cccc2ccccc12,259.35,2.58,41.5,2,3,enzyme,199.5
+CPD-022,CC12CCC3C(CCC4=CC(=O)CCC34C)C1CCC2O,288.43,3.88,37.3,1,2,cell,104.0
+CPD-023,CN1CCCC1c1cccnc1,162.24,1.85,16.1,0,2,cell,
+CPD-024,OC(=O)c1ccccc1O,138.12,1.09,57.5,2,2,enzyme,261.8
+CPD-025,CCOC(=O)c1ccc(N)cc1,165.19,1.45,52.3,1,3,cell,266.6
+CPD-026,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1,446.91,4.28,,1,7,cell,930.8
+CPD-027,CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1,270.35,1.78,75.3,2,3,cell,710.4
+CPD-028,CC(=O)Oc1ccccc1C(=O)O,180.16,1.31,63.6,1,3,cell,544.4
+CPD-029,CCN(CC)CC(=O)Nc1c(C)cccc1C,234.34,2.58,32.3,1,2,cell ,317.3
+CPD-030,CC[C@H](C)[C@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)CNC(=O)[C@@H](N)Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O,1063.27,1.53,357.7,13,12,cell,800000.0
+CPD-031,CC(=O)Nc1ccc(O)cc1,151.16,1.35,49.3,2,2,enzyme,588.7
+CPD-032,OC1(CCN(CCCC(=O)c2ccc(F)cc2)CC1)c1ccc(Cl)cc1,375.87,4.43,40.5,1,3,enzyme,160.2
+CPD-033,OC(=O)COCCN1CCN(CC1)C(c1ccccc1)c1ccc(Cl)cc1,388.9,3.15,53.0,1,4,enzyme,418.2
+CPD-006,OC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl,296.15,4.36,49.3,2,2,enzyme,153.7
+CPD-021,CC(C)NCC(O)COc1cccc2ccccc12,259.35,2.58,41.5,2,3,enzyme,199.5
+CPD-036,C1CC((,,3.61,67.5,1,4,enzyme,454.1
